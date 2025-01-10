@@ -56,10 +56,10 @@ Levykkeeltä (3)
 Tai verkon asennuspalvelimelta (4).
 
 ```
-Name: osticket
+Name: helpdesk
 Generation: Generation 2
 Memory: 4096 MB
 Network: NatSwitch
-Hard Disk: D:\Hyper-V\osticket\osticket\Virtual Hard Disks\osticket.vhdx (VHDX, dynamically expanding)
+Hard Disk: D:\Hyper-V\helpdesk\helpdesk\Virtual Hard Disks\helpdesk.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed at a later time
 ```
