@@ -4,11 +4,11 @@ _OSTicket on palvelupyyntöjen hallintaan tarkoitettu avoimen lähdekoodin sovel
 
 # Hyper-V virtuaalikone
 
-Palvelupyyntöjen hallintajärjestelmä asennetaan **Debian 12 **-virtuaalikoneeseen. Hyper-V-koneen asetukset ilmenevät seuraavasta taulukosta:
+Palvelupyyntöjen hallintajärjestelmä asennetaan **Debian 12**-virtuaalikoneeseen. Hyper-V-koneen asetukset ilmenevät seuraavasta taulukosta:
 
 | Asetus | Arvo |
 |---|---|
 RAM | 4 GB
 CPU/ydin | 3 kpl
 Levytila | 20 GB
-Verkkoliitäntä | NATswitch
+Verkkoliitäntä | NatSwitch
