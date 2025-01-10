@@ -38,3 +38,9 @@ Tarkista aina asennettavan järjestelmän dokumentaatiosta minimivaatimukset tai
 
 Valitaan tarkoitukseen soveltuva virtuaalikytkin. `Bridged`-verkko mahdollistaa virtuaalkoneen kytkemisen suoraan todelliseen lähiverkkoon. Virtuaalikoneelle on silloin annettava oikeassa verkossa toimivat IP-asetukset. `NatSwitch` mahdollistaa sen, että virtuaalikoneella on jokin muu kuin oikean verkon IP-osoite. Kun kone liikennöi Internetiin, sen IP-osoitteen tilalle annetaan oikean koneen IP-osoite. `Default Switch`-asetusta voi kokeilla, mikäli `NatSwitch`-asetuksella ei saa yhteyttä Internetiin.
 
+![image](https://github.com/user-attachments/assets/593f6ad5-171d-49bb-b0af-310a2e7fc1ca)
+
+
+Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin virtuaalikone (1) tai virtuaalikone voi käyttää aiemmin luotua levyä (2) tai se voidaan luoda myöhemmin (3).
+
+:warning:Oletuksena kiintolevyn koko on 127 GB, levyn koko OSTicketin levylle voi olla esim 20GB.
