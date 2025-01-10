@@ -41,8 +41,25 @@ Valitaan tarkoitukseen soveltuva virtuaalikytkin. `Bridged`-verkko mahdollistaa 
 ![image](https://github.com/user-attachments/assets/593f6ad5-171d-49bb-b0af-310a2e7fc1ca)
 
 
-Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin virtuaalikone (1) tai virtuaalikone voi käyttää aiemmin luotua levyä (2) tai se voidaan luoda myöhemmin (3).
+Virtuaalikoneelle määritellään kiintolevy, joka voidaan luoda samalla kuin virtuaalikone (1)
+tai virtuaalikone voi käyttää aiemmin luotua levyä (2)
+tai se voidaan luoda myöhemmin (3).
 
 :warning: Oletuksena kiintolevyn koko on 127 GB, levyn koko OSTicketin levylle voi olla esim 20GB.
 
 ![image](https://github.com/user-attachments/assets/ea95cd87-2b2d-4014-a586-0c70b914bd93)
+
+
+Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtuva asennus (1).
+Asennuksen voi tehdä myös oikealta DVD-asemalta ISO-tiedostosta (2).
+Levykkeeltä (3)
+Tai verkon asennuspalvelimelta (4).
+
+```
+Name: osticket
+Generation: Generation 2
+Memory: 4096 MB
+Network: NatSwitch
+Hard Disk: D:\Hyper-V\osticket\osticket\Virtual Hard Disks\osticket.vhdx (VHDX, dynamically expanding)
+Operating System: Will be installed at a later time
+```
