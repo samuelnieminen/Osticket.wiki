@@ -9,6 +9,9 @@ Palvelupyyntöjen hallintajärjestelmä asennetaan **Debian 12**-virtuaalikonees
 | Asetus | Arvo |
 |---|---|
 RAM | 4 GB
-CPU/ydin | 3 kpl
+CPU / ydin | 3 kpl
 Levytila | 20 GB
 Verkkoliitäntä | NatSwitch
+Secure Boot | Microsoft UEFI Certificate Authority
+Kiintolevy | helpdesk.vhdx
+DVD-asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
