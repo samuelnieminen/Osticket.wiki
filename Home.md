@@ -52,7 +52,7 @@ tai se voidaan luoda myöhemmin (3).
 
 Lopuksi määritellään, mistä virtuaalikoneen käyttöjärjestelmän asennusmedia löytyy. Usein on järkevää valita myöhemmin tapahtuva asennus (1).
 Asennuksen voi tehdä myös oikealta DVD-asemalta ISO-tiedostosta (2).
-Levykkeeltä (3)
+Levykkeeltä (3).
 Tai verkon asennuspalvelimelta (4).
 
 ```
@@ -63,3 +63,8 @@ Network: NatSwitch
 Hard Disk: D:\Hyper-V\helpdesk\helpdesk\Virtual Hard Disks\helpdesk.vhdx (VHDX, dynamically expanding)
 Operating System: Will be installed at a later time
 ```
+
+![image](https://github.com/user-attachments/assets/a4269563-6cdf-4aaf-909f-15dc50199ad0)
+
+
+
