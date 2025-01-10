@@ -17,3 +17,10 @@ Kiintolevy | helpdesk.vhdx
 DVD-asema | `M:\lnx\Debian\debian-12.7.0-amd64-netinst.iso`
 
 ![image](https://github.com/user-attachments/assets/977cfc9c-6970-4f15-a263-abc484c09a14)
+
+
+Nimetään virtuaalikone (1)
+Valitaan tallennushakemisto (2)
+Ja painetaan next (3)
+
+![image](https://github.com/user-attachments/assets/85b03628-e5af-4652-95d4-b2c71da75047)
