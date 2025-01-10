@@ -64,7 +64,12 @@ Hard Disk: D:\Hyper-V\helpdesk\helpdesk\Virtual Hard Disks\helpdesk.vhdx (VHDX, 
 Operating System: Will be installed at a later time
 ```
 
+## Asetusten korjaaminen
+
 ![image](https://github.com/user-attachments/assets/a4269563-6cdf-4aaf-909f-15dc50199ad0)
+
+
+
 
 
 
